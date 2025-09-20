@@ -1,0 +1,197 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Task card hover effect */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Completed tasks */
+.card.bg-light {
+  background-color: #f8f9fa !important;
+  opacity: 0.9;
+}
+
+/* Progress bars */
+.progress {
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  font-weight: bold;
+  line-height: 20px;
+}
+
+/* Modal customization */
+.modal-content {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Buttons */
+.btn:focus, .btn:active {
+  outline: none;
+  box-shadow: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .card h5 {
+    font-size: 1rem;
+  }
+  .card p {
+    font-size: 0.85rem;
+  }
+}
+
+/* General container spacing */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 10px;
+}
+
+/* Task cards */
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: default;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Completed tasks */
+.text-decoration-line-through {
+  text-decoration: line-through;
+}
+
+/* Stats cards */
+.card-body h2 {
+  font-size: 2rem;
+}
+
+.card-body h5 {
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .card-body h2 {
+    font-size: 1.5rem;
+  }
+  .card-body h5 {
+    font-size: 0.9rem;
+  }
+
+  /* Buttons: only icon for mobile */
+  .btn span.d-none.d-md-inline {
+    display: none !important;
+  }
+
+  /* Smaller icons in tasks */
+  .fas, .bi {
+    font-size: 0.9rem;
+  }
+}
+
+/* Task list items */
+.card-body .form-check-input {
+  transform: scale(1.2);
+  margin-top: 0.3rem;
+}
+
+/* Progress bar for goals */
+.progress {
+  height: 20px;
+}
+
+.progress-bar {
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Modal adjustments */
+.modal-body input,
+.modal-body textarea {
+  margin-bottom: 0.5rem;
+}
+
+/* Filter buttons */
+.btn-outline-primary.active {
+  background-color: #0d6efd;
+  color: white;
+  border-color: #0d6efd;
+}
+
+.btn-outline-primary {
+  margin-bottom: 5px;
+}
+
+/* Hover effects for task cards */
+.card-body div:hover h5,
+.card-body div:hover p {
+  color: #0d6efd;
+}
+
+/* Task due date style */
+.text-danger.fw-bold {
+  font-weight: bold;
+}
+
+/* Align logo with title */
+.todo-logo {
+  height: 32px;
+  width: 32px;
+  margin-right: 8px;
+}
+
+/* Make stats cards inline on mobile */
+@media (max-width: 576px) {
+  .row.mb-4.g-3 > .col-12 {
+    display: block !important;
+    margin-bottom: 10px;
+  }
+}
+
+
